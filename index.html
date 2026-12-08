@@ -1,6 +1,17 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
+<script data-www-redirect>
+(function () {
+  if (window.location.hostname === 'somoday.com') {
+    var target = new URL(window.location.href);
+    target.protocol = 'https:';
+    target.hostname = 'www.somoday.com';
+    target.port = '';
+    window.location.replace(target.href);
+  }
+})();
+</script>
     <meta charset="utf-8" />
     <script>
         // Safari兼容性：在HTML解析的最早时机就禁用滚动恢复
